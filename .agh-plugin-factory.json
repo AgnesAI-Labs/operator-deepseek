@@ -1,8 +1,10 @@
 {
   "managedBy": "agh-plugin-factory",
-  "phase": "initializing",
   "packageName": "@aerovato/operator-deepseek",
+  "version": "0.5.1",
   "canonicalId": "npm:@aerovato/operator-deepseek@0.5.1",
+  "originRepo": "aerovato/operator-memory",
   "sourceDigest": "sha256:c5753c38dbae5043e85b01e30ad5516e84ad398cc12e6a7f6f81b45347c8e465",
-  "candidateDigest": "sha256:30af2a894488bda0c6bd11af77a988424bbab8abfe097e090499729df3b9dbf1"
+  "candidateDigest": "sha256:30af2a894488bda0c6bd11af77a988424bbab8abfe097e090499729df3b9dbf1",
+  "updatedAt": "2026-12-23T22:00:50.036Z"
 }

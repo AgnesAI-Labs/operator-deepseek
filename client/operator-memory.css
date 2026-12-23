@@ -1,0 +1,28 @@
+.operator-memory-indicator {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: 1px 8px;
+  border: none;
+  border-radius: 999px;
+  corner-shape: round;
+  background: transparent;
+  color: var(--agnes-text-tertiary);
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 20px;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.operator-memory-indicator:hover {
+  background: var(--agnes-bg-hover);
+  color: var(--agnes-text-secondary);
+}
+
+.operator-memory-indicator__label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

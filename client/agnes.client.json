@@ -1,0 +1,10 @@
+{
+  "client": {
+    "entry": "./index.js",
+    "styles": ["./operator-memory.css"],
+    "slots": ["conversation.composer.dock"],
+    "publicConfig": {
+      "version": "0.5.1"
+    }
+  }
+}
